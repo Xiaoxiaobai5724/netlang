@@ -1,0 +1,40 @@
+{
+  "name": "Xiaoxiaobai5724/netlang",
+  "description": "Funny Chinese language pack for Flarum.",
+  "keywords": [
+    "flarum",
+    "locale",
+    "extension",
+    "Chinsese",
+    "中文",
+    "梗体中文"
+  ],
+  "type": "flarum-extension",
+  "license": "MIT",
+  "require": {
+    "flarum/core": "^1.0.0"
+  },
+  "replace": {
+    "littlegolden/flarum-lang-simplified-chinese": "*",
+    "ffans/lang-simplified-chinese": "*"
+  },
+  "extra": {
+    "flarum-extension": {
+      "title": "梗体中文",
+      "category": "language",
+      "icon": {
+        "image": "icon.png",
+        "backgroundColor": "#fff",
+        "backgroundSize": "cover",
+        "backgroundPosition": "center"
+      }
+    },
+    "flarum-locale": {
+      "code": "zh-US",
+      "title": "梗体中文"
+    },
+    "branch-alias": {
+      "dev-master": "1.x-dev"
+    }
+  }
+}
